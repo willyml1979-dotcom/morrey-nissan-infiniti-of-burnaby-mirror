@@ -1,7 +1,7 @@
 {
   "dealership": "Morrey Nissan Infiniti Of Burnaby",
-  "generated_at": "2026-11-18T15:42:41",
-  "vehicle_count": 132,
+  "generated_at": "2026-12-10T04:34:05",
+  "vehicle_count": 137,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -238,6 +238,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2012 Toyota Corolla",
+      "vin": "2T1BU4EE5CC850113",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/66790bc9533f.html",
+      "year": 2012,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "used",
+      "price": 9500.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2014 Nissan NV",
       "vin": "1N6BF0KY6EN101805",
       "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/5b9cb9d609a3.html",
@@ -249,17 +260,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Subaru Legacy",
-      "vin": "4S3BMJN62E2014722",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/c7170fd43eac.html",
-      "year": 2014,
-      "make": "Subaru",
-      "model": "Legacy",
-      "condition": "used",
-      "price": 6980.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2015 MINI Cooper Hardtop 5 Door",
       "vin": "WMWXU3C58F2B58952",
       "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/c8bb0bf64417.html",
@@ -267,7 +267,7 @@
       "make": "MINI",
       "model": "Cooper",
       "condition": "used",
-      "price": 13600.0,
+      "price": 11888.0,
       "price_currency": "CAD"
     },
     {
@@ -282,36 +282,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Infiniti QX70",
-      "vin": "JN8CS1MW6HM412458",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/d8035cac776e.html",
-      "year": 2017,
-      "make": "Infiniti",
-      "model": "QX70",
-      "condition": "used",
-      "price": 24880.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Nissan LEAF",
-      "vin": "1N4AZ1CP8JC309844",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/966549290cfa.html",
+      "name": "2018 Nissan Qashqai",
+      "vin": "JN1BJ1CR8JW261755",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/22c24a063646.html",
       "year": 2018,
       "make": "Nissan",
-      "model": "LEAF",
+      "model": "Qashqai",
       "condition": "used",
-      "price": 14500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Nissan Murano",
-      "vin": "5N1AZ2MH2JN166557",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/4e6bf716698a.html",
-      "year": 2018,
-      "make": "Nissan",
-      "model": "Murano",
-      "condition": "used",
-      "price": 17980.0,
+      "price": 14980.0,
       "price_currency": "CAD"
     },
     {
@@ -326,28 +304,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Subaru Legacy",
-      "vin": "4S3BNFN64J3038132",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/09a6104291d0.html",
-      "year": 2018,
-      "make": "Subaru",
-      "model": "Legacy",
-      "condition": "used",
-      "price": 17500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Nissan LEAF",
-      "vin": "1N4AZ1CP5KC305283",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/6743e654e189.html",
-      "year": 2019,
-      "make": "Nissan",
-      "model": "LEAF",
-      "condition": "used",
-      "price": 14888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Nissan NV200 Compact Cargo",
       "vin": "3N6CM0KN7LK690883",
       "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/b57c95708abe.html",
@@ -356,28 +312,6 @@
       "model": "NV200 Compact Cargo",
       "condition": "used",
       "price": 25980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Nissan Rogue",
-      "vin": "5N1AT2MV5LC804743",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/4d1cbc86c395.html",
-      "year": 2020,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 21980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Subaru Outback",
-      "vin": "4S4BTHJD8L3156365",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/b438e394e4a3.html",
-      "year": 2020,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "used",
-      "price": 27980.0,
       "price_currency": "CAD"
     },
     {
@@ -399,29 +333,18 @@
       "make": "Nissan",
       "model": "Qashqai",
       "condition": "used",
-      "price": 19980.0,
+      "price": 19800.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Nissan Rogue",
-      "vin": "5N1AT3AB3MC833577",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/af9e5d2939ed.html",
+      "name": "2021 Nissan NV200 Compact Cargo",
+      "vin": "3N6CM0KN8MK699769",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/7da3d10123cd.html",
       "year": 2021,
       "make": "Nissan",
-      "model": "Rogue",
+      "model": "NV200 Compact Cargo",
       "condition": "used",
-      "price": 19980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Porsche Macan",
-      "vin": "WP1AA2A52MLB07870",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/90025c085caf.html",
-      "year": 2021,
-      "make": "Porsche",
-      "model": "Macan",
-      "condition": "used",
-      "price": 39500.0,
+      "price": 17800.0,
       "price_currency": "CAD"
     },
     {
@@ -436,14 +359,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Jeep Wrangler",
-      "vin": "1C4HJXCG1NW173273",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/0e1329692faa.html",
+      "name": "2022 Nissan Qashqai",
+      "vin": "JN1BJ1AW5NW472149",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/754bec7a8d0f.html",
       "year": 2022,
-      "make": "Jeep",
-      "model": "Wrangler",
+      "make": "Nissan",
+      "model": "Qashqai",
       "condition": "used",
-      "price": 38800.0,
+      "price": 18800.0,
       "price_currency": "CAD"
     },
     {
@@ -455,28 +378,6 @@
       "model": "RAV4",
       "condition": "used",
       "price": 43980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Infiniti QX60",
-      "vin": "5N1DL1FSXPC330613",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/ff98e85a0185.html",
-      "year": 2023,
-      "make": "Infiniti",
-      "model": "QX60",
-      "condition": "used",
-      "price": 35888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Nissan Qashqai",
-      "vin": "JN1BJ1BW7PW105044",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/6222be962b8a.html",
-      "year": 2023,
-      "make": "Nissan",
-      "model": "Qashqai",
-      "condition": "used",
-      "price": 23800.0,
       "price_currency": "CAD"
     },
     {
@@ -514,35 +415,68 @@
     },
     {
       "name": "2023 Nissan Kicks",
-      "vin": "3N1CP5BV3PL549156",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/60b40dc43034.html",
-      "year": 2023,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 18880.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Nissan Versa",
-      "vin": "3N1CN8DV0PL820646",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/1b8e71acabc7.html",
-      "year": 2023,
-      "make": "Nissan",
-      "model": "Versa",
-      "condition": "used",
-      "price": 15980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Nissan Kicks",
       "vin": "3N1CP5BV4PL546721",
       "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/1a9eb5343879.html",
       "year": 2023,
       "make": "Nissan",
       "model": "Kicks",
       "condition": "used",
-      "price": 16888.0,
+      "price": 16800.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Nissan Kicks",
+      "vin": "3N1CP5CV7PL476453",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/7604285c09a4.html",
+      "year": 2023,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used",
+      "price": 16500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Nissan Pathfinder",
+      "vin": "5N1DR3DF7PC238083",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/740c8ea86299.html",
+      "year": 2023,
+      "make": "Nissan",
+      "model": "Pathfinder",
+      "condition": "used",
+      "price": 37980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Nissan Rogue",
+      "vin": "JN8BT3CB1PW199926",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/c6d90ed53a62.html",
+      "year": 2023,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 26800.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Toyota 4Runner",
+      "vin": "JTENU5JR0P6170012",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/897f5f4cbcdb.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "4Runner",
+      "condition": "used",
+      "price": 52888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Volvo XC90",
+      "vin": "YV4062PW0P1986619",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/2fa9bff8c626.html",
+      "year": 2023,
+      "make": "Volvo",
+      "model": "XC90",
+      "condition": "used",
+      "price": 49980.0,
       "price_currency": "CAD"
     },
     {
@@ -579,14 +513,25 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Infiniti QX60",
+      "vin": "5N1DL1FS6RC339442",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/1b05aca4c913.html",
+      "year": 2024,
+      "make": "Infiniti",
+      "model": "QX60",
+      "condition": "used",
+      "price": 37980.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Infiniti QX80",
-      "vin": "JN8AZ2AE4R9327174",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/6a9552bc13e5.html",
+      "vin": "JN8AZ2AC7R9501172",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/045bac635bea.html",
       "year": 2024,
       "make": "Infiniti",
       "model": "QX80",
       "condition": "used",
-      "price": 55980.0,
+      "price": 56800.0,
       "price_currency": "CAD"
     },
     {
@@ -656,17 +601,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Nissan Pathfinder",
-      "vin": "5N1DR3BE1RC285638",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/95ea40ccfd5d.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Pathfinder",
-      "condition": "used",
-      "price": 43980.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Nissan Sentra",
       "vin": "3N1AB8BVXRY309972",
       "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/9db43e4e8523.html",
@@ -686,17 +620,6 @@
       "model": "Pathfinder",
       "condition": "used",
       "price": 43980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Sentra",
-      "vin": "3N1AB8CV4RY368482",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/377409cca731.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Sentra",
-      "condition": "used",
-      "price": 21980.0,
       "price_currency": "CAD"
     },
     {
@@ -744,28 +667,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Nissan Kicks",
-      "vin": "3N1CP5DV0RL511318",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/94205539946c.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 20800.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Rogue",
-      "vin": "JN8BT3BBXRW283621",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/99ff81a64f97.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 27500.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Nissan Rogue",
       "vin": "JN8BT3BB1RW182435",
       "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/a2b06a75ceb2.html",
@@ -773,18 +674,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 27500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Rogue",
-      "vin": "JN8BT3AB3RW439161",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/f65e4fff71b9.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 24500.0,
+      "price": 26500.0,
       "price_currency": "CAD"
     },
     {
@@ -821,14 +711,80 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Nissan LEAF",
+      "vin": "1N4CZ1CV1RC554956",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/40dfafb3447c.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "LEAF",
+      "condition": "used",
+      "price": 28980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Nissan Kicks",
+      "vin": "3N1CP5CV2RL568699",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/399222a20d8d.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used",
+      "price": 19500.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Nissan Rogue",
-      "vin": "JN8BT3DD3RW255982",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/f8ff2de8d1a5.html",
+      "vin": "JN8BT3BB0RW281733",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/f5e3d77b9070.html",
       "year": 2024,
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 30888.0,
+      "price": 26800.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Nissan Kicks",
+      "vin": "3N1CP5DV2RL481898",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/5229871b7123.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used",
+      "price": 23980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Nissan Rogue",
+      "vin": "JN8BT3CB0RW176026",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/e0b66b486378.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 28500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Nissan Kicks",
+      "vin": "3N1CP5CV3RL553578",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/dfb345a84b87.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used",
+      "price": 19888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Nissan Rogue",
+      "vin": "JN8BT3CB6RW291150",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/ef59cb5c90db.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 28500.0,
       "price_currency": "CAD"
     },
     {
@@ -840,17 +796,6 @@
       "model": "Crosstrek",
       "condition": "used",
       "price": 34980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Toyota Corolla",
-      "vin": "JTDBDMHE1R3009077",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/3e2902f6c623.html",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "Corolla",
-      "condition": "used",
-      "price": 30980.0,
       "price_currency": "CAD"
     },
     {
@@ -887,17 +832,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Volvo XC90",
-      "vin": "YV4062PF7R1209406",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/77c3fc2b91be.html",
-      "year": 2024,
-      "make": "Volvo",
-      "model": "XC90",
-      "condition": "used",
-      "price": 58800.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Volvo XC60",
       "vin": "LYVL12RL7RB900767",
       "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/c211dc599232.html",
@@ -920,14 +854,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Venue",
-      "vin": "KMHRC8A35SU348423",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/faf7e8cffb5d.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Venue",
+      "name": "2024 Volvo XC60",
+      "vin": "LYVL12RMXRB850665",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/f499e012e40f.html",
+      "year": 2024,
+      "make": "Volvo",
+      "model": "XC60",
       "condition": "used",
-      "price": 20800.0,
+      "price": 48800.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Volvo XC60 Recharge",
+      "vin": "LYVH60DM1RB852890",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/11e6e8c39ad2.html",
+      "year": 2024,
+      "make": "Volvo",
+      "model": "XC60",
+      "condition": "used",
+      "price": 61500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Mazda Mazda3 Sport",
+      "vin": "JM1BPBMM2S1784692",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/c00be409663d.html",
+      "year": 2025,
+      "make": "Mazda",
+      "model": "Mazda3",
+      "condition": "used",
+      "price": 32980.0,
       "price_currency": "CAD"
     },
     {
@@ -964,14 +920,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Rogue",
-      "vin": "JN8BT3BB4SW167417",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/3eb63a5e266f.html",
+      "name": "2025 Nissan Kicks Play",
+      "vin": "3N1CP5CV5SL490747",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/86d185cea3e9.html",
       "year": 2025,
       "make": "Nissan",
-      "model": "Rogue",
+      "model": "Kicks",
       "condition": "used",
-      "price": 27980.0,
+      "price": 20800.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Nissan Kicks Play",
+      "vin": "3N1CP5BV6SL469228",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/7c2375a6ba28.html",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used",
+      "price": 20800.0,
       "price_currency": "CAD"
     },
     {
@@ -986,58 +953,80 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Volvo XC40",
-      "vin": "YV4L12UC8S2467150",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/d9ec43601c06.html",
-      "year": 2025,
-      "make": "Volvo",
-      "model": "XC40",
-      "condition": "used",
-      "price": 42800.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Volvo XC40",
-      "vin": "YV4L12UC4S2471650",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/b71565212478.html",
-      "year": 2025,
-      "make": "Volvo",
-      "model": "XC40",
-      "condition": "used",
-      "price": 42800.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Volvo XC90 Plug-In Hybrid",
-      "vin": "YV4H60PF4S1295500",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/93655af93e9d.html",
+      "vin": "YV4H60PF0S1318187",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/1147df354d3c.html",
       "year": 2025,
       "make": "Volvo",
       "model": "XC90 Plug-In Hybrid",
       "condition": "used",
-      "price": 69980.0,
+      "price": 68800.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Volvo EX30",
-      "vin": "YV4EK3ZK7SS112515",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/6dff2d7ab32f.html",
+      "name": "2025 Volvo XC90 Plug-In Hybrid",
+      "vin": "YV4H60PF3S1308480",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/702dc901ac75.html",
       "year": 2025,
       "make": "Volvo",
-      "model": "EX30",
+      "model": "XC90 Plug-In Hybrid",
       "condition": "used",
-      "price": 41980.0,
+      "price": 68800.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Civic Sedan",
-      "vin": "2HGFE2F5XTH102093",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/924c6a8eccc8.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Sedan",
+      "name": "2025 Volvo XC60",
+      "vin": "LYVM12RC7SB057793",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/1009f0bc97db.html",
+      "year": 2025,
+      "make": "Volvo",
+      "model": "XC60",
       "condition": "used",
-      "price": 34500.0,
+      "price": 47980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Volvo XC40",
+      "vin": "YV4L12UC4S2490795",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/fa98aa241235.html",
+      "year": 2025,
+      "make": "Volvo",
+      "model": "XC40",
+      "condition": "used",
+      "price": 41800.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Volvo XC90 Plug-In Hybrid",
+      "vin": "YV4H60PG9S1383094",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/67ea41385eaa.html",
+      "year": 2025,
+      "make": "Volvo",
+      "model": "XC90 Plug-In Hybrid",
+      "condition": "used",
+      "price": 74980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Volvo XC60 Plug-In Hybrid",
+      "vin": "LYVH60RC2SB046207",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/427b13cb5eca.html",
+      "year": 2025,
+      "make": "Volvo",
+      "model": "XC60 Plug-In Hybrid",
+      "condition": "used",
+      "price": 59800.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Volvo XC90 Plug-In Hybrid",
+      "vin": "YV4H60PF6S1322292",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/10120da70ec8.html",
+      "year": 2025,
+      "make": "Volvo",
+      "model": "XC90 Plug-In Hybrid",
+      "condition": "used",
+      "price": 68800.0,
       "price_currency": "CAD"
     },
     {
@@ -1066,6 +1055,28 @@
       "name": "2026 Nissan Rogue",
       "vin": "JN8BT3BB3TW087883",
       "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/1e998f648110.html",
+      "year": 2026,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 29980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Nissan Rogue",
+      "vin": "JN8BT3BB8TW090374",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/6cd304da2f12.html",
+      "year": 2026,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 29980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Nissan Rogue",
+      "vin": "JN8BT3BB4TW089951",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/5f9510d0ad7f.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Rogue",
@@ -1257,7 +1268,7 @@
       "make": "Volvo",
       "model": "XC40",
       "condition": "used",
-      "price": 46800.0,
+      "price": 46500.0,
       "price_currency": "CAD"
     },
     {
@@ -1268,18 +1279,7 @@
       "make": "Volvo",
       "model": "XC90",
       "condition": "used",
-      "price": 66980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volvo XC60",
-      "vin": "YV4M12RD3T1452276",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/1edc7ce29a6d.html",
-      "year": 2026,
-      "make": "Volvo",
-      "model": "XC60",
-      "condition": "used",
-      "price": 57800.0,
+      "price": 65980.0,
       "price_currency": "CAD"
     },
     {
@@ -1301,7 +1301,7 @@
       "make": "Volvo",
       "model": "XC90 Plug-In Hybrid",
       "condition": "used",
-      "price": 72980.0,
+      "price": 69980.0,
       "price_currency": "CAD"
     },
     {
@@ -1334,29 +1334,7 @@
       "make": "Volvo",
       "model": "XC90 Plug-In Hybrid",
       "condition": "used",
-      "price": 73800.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volvo XC60",
-      "vin": "YV4M12RM3T1453041",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/2655fb237bff.html",
-      "year": 2026,
-      "make": "Volvo",
-      "model": "XC60",
-      "condition": "used",
-      "price": 57980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volvo XC90 Plug-In Hybrid",
-      "vin": "YV4H60PM6T1457952",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/69626e7989a3.html",
-      "year": 2026,
-      "make": "Volvo",
-      "model": "XC90 Plug-In Hybrid",
-      "condition": "used",
-      "price": 77980.0,
+      "price": 69980.0,
       "price_currency": "CAD"
     },
     {
@@ -1368,6 +1346,83 @@
       "model": "XC90 Plug-In Hybrid",
       "condition": "used",
       "price": 77777.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Volvo XC90 Plug-In Hybrid",
+      "vin": "YV4H60PM1T1474965",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/a173f4d12037.html",
+      "year": 2026,
+      "make": "Volvo",
+      "model": "XC90 Plug-In Hybrid",
+      "condition": "used",
+      "price": 81980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Volvo XC60",
+      "vin": "YV4M12RC5T1466235",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/81547a1fa033.html",
+      "year": 2026,
+      "make": "Volvo",
+      "model": "XC60",
+      "condition": "used",
+      "price": 54980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Volvo XC40",
+      "vin": "YV4L12UM1T2783645",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/7492b528fcb6.html",
+      "year": 2026,
+      "make": "Volvo",
+      "model": "XC40",
+      "condition": "used",
+      "price": 46980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Volvo XC60 Plug-In Hybrid",
+      "vin": "YV4H60RP2T1468499",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/986d9b7896a7.html",
+      "year": 2026,
+      "make": "Volvo",
+      "model": "XC60 Plug-In Hybrid",
+      "condition": "used",
+      "price": 77980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Volvo XC90 Plug-In Hybrid",
+      "vin": "YV4H60PM0T1509561",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/7d699644c6c9.html",
+      "year": 2026,
+      "make": "Volvo",
+      "model": "XC90 Plug-In Hybrid",
+      "condition": "used",
+      "price": 79980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Volvo V60 Cross Country",
+      "vin": "YV4L12WL2T2173161",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/2e7f7562e75a.html",
+      "year": 2026,
+      "make": "Volvo",
+      "model": "V60",
+      "condition": "used",
+      "price": 59500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Volvo XC60",
+      "vin": "YV4M12RM8T1466304",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/93a014adbb60.html",
+      "year": 2026,
+      "make": "Volvo",
+      "model": "XC60",
+      "condition": "used",
+      "price": 56500.0,
       "price_currency": "CAD"
     }
   ]
