@@ -1,7 +1,7 @@
 {
   "dealership": "Morrey Nissan Infiniti Of Burnaby",
-  "generated_at": "2026-12-10T04:34:05",
-  "vehicle_count": 137,
+  "generated_at": "2026-12-10T04:39:28",
+  "vehicle_count": 132,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -27,14 +27,6 @@
       "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/new/e3801385d012.html",
       "condition": "new",
       "price": 122743.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Infiniti2025 QX50 SPORT",
-      "vin": "3PCAJ5FB3SF113548",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/new/1165df22c190.html",
-      "condition": "new",
-      "price": 61240.0,
       "price_currency": "CAD"
     },
     {
@@ -78,14 +70,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Infiniti2026 QX60 Sport",
-      "vin": "5N1AL1FS0TC349720",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/new/2b2134cfca8f.html",
-      "condition": "new",
-      "price": 74443.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Infiniti2026 QX60 Autograph",
       "vin": "5N1AL1HU7TC356114",
       "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/new/3da584eec848.html",
@@ -118,27 +102,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Infiniti2027 QX65 Sport",
-      "vin": "5N1AC0FX9VC600260",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/new/ef8862b60f9d.html",
-      "condition": "new",
-      "price": 71893.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Infiniti2027 QX60 Autograph",
       "vin": "5N1AL1HZ0VC332168",
       "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/new/b6c04d9deb54.html",
       "condition": "new",
       "price": 83893.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Infiniti2027 QX65 Sport",
-      "vin": "5N1AC0FX6VC601379",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/new/655107f7f7ef.html",
-      "condition": "new",
-      "price": 74443.0,
       "price_currency": "CAD"
     },
     {
@@ -195,14 +163,6 @@
       "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/new/da2066a33c64.html",
       "condition": "new",
       "price": 74443.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Infiniti2027 QX60 Luxe",
-      "vin": "5N1AL1F88VC342439",
-      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/new/ae03b9045a53.html",
-      "condition": "new",
-      "price": 72443.0,
       "price_currency": "CAD"
     },
     {
