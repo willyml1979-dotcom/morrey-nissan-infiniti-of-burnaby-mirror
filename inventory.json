@@ -1,7 +1,7 @@
 {
   "dealership": "Morrey Nissan Infiniti Of Burnaby",
-  "generated_at": "2026-12-10T04:39:28",
-  "vehicle_count": 132,
+  "generated_at": "2026-12-11T01:33:42",
+  "vehicle_count": 133,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -348,7 +348,7 @@
       "make": "Nissan",
       "model": "Sentra",
       "condition": "used",
-      "price": 19300.0,
+      "price": 18980.0,
       "price_currency": "CAD"
     },
     {
@@ -359,7 +359,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 28888.0,
+      "price": 27980.0,
       "price_currency": "CAD"
     },
     {
@@ -370,7 +370,7 @@
       "make": "Nissan",
       "model": "LEAF",
       "condition": "used",
-      "price": 27500.0,
+      "price": 26980.0,
       "price_currency": "CAD"
     },
     {
@@ -469,7 +469,7 @@
       "make": "Infiniti",
       "model": "Q50",
       "condition": "used",
-      "price": 32980.0,
+      "price": 32500.0,
       "price_currency": "CAD"
     },
     {
@@ -535,7 +535,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 27800.0,
+      "price": 26980.0,
       "price_currency": "CAD"
     },
     {
@@ -557,7 +557,7 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "used",
-      "price": 20980.0,
+      "price": 20888.0,
       "price_currency": "CAD"
     },
     {
@@ -568,7 +568,7 @@
       "make": "Nissan",
       "model": "Sentra",
       "condition": "used",
-      "price": 19980.0,
+      "price": 18980.0,
       "price_currency": "CAD"
     },
     {
@@ -645,7 +645,7 @@
       "make": "Nissan",
       "model": "Pathfinder",
       "condition": "used",
-      "price": 45800.0,
+      "price": 44900.0,
       "price_currency": "CAD"
     },
     {
@@ -656,7 +656,7 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "used",
-      "price": 19888.0,
+      "price": 18900.0,
       "price_currency": "CAD"
     },
     {
@@ -1052,7 +1052,7 @@
       "make": "Toyota",
       "model": "Prius Plug-In Hybrid",
       "condition": "used",
-      "price": 35900.0,
+      "price": 34350.0,
       "price_currency": "CAD"
     },
     {
@@ -1295,6 +1295,17 @@
       "model": "XC90 Plug-In Hybrid",
       "condition": "used",
       "price": 69980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Volvo XC60",
+      "vin": "YV4M12RM3T1453041",
+      "url": "https://willyml1979-dotcom.github.io/morrey-nissan-infiniti-of-burnaby-mirror/used/2655fb237bff.html",
+      "year": 2026,
+      "make": "Volvo",
+      "model": "XC60",
+      "condition": "used",
+      "price": 57980.0,
       "price_currency": "CAD"
     },
     {
